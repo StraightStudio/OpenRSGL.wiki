@@ -1,8 +1,8 @@
 # Welcome to the Stratwenty wiki!
 > _This is not a complete project, just a sandbox-like app._
 
-1. [Configuration file](https://github.com/pifagorua/Stratwenty/wiki/_new#1-configuration-file)
-2. [Scene describing files](https://github.com/pifagorua/Stratwenty/wiki/_new#2-scene-describing-files)
+1. [Configuration file](https://github.com/pifagorua/Stratwenty/wiki/#1-configuration-file)
+2. [Scene describing files](https://github.com/pifagorua/Stratwenty/wiki/#2-scene-describing-files)
 
 
 ## 1. Configuration file

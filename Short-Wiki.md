@@ -33,10 +33,10 @@ Here is example:
 }
 ```
 
-Let's start from basics.
-* _app_name_ - Name of game which will be displayed in window bar
+Let's start from basics:
+* _app_name_ - Name of game which will be displayed in window title
 * _app_author_ - Author name for info in menu. ( Soon )
-* _app_version_ -  Will be displayed with _app_name_ in window bar
+* _app_version_ -  Game version in hex format, will be displayed with _app_name_ in window title
 
 Then some very easy to understand parameters:
 * _width_ - Width of window to be displayed

@@ -1,10 +1,6 @@
 # Welcome to the Stratwenty wiki!
 > _This is not a complete project, just a sandbox-like app._
 
-1. [Configuration file](https://github.com/pifagorua/Stratwenty/wiki/#1-configuration-file)
-2. [Scene describing files](https://github.com/pifagorua/Stratwenty/wiki/#2-scene-describing-files)
-
-
 ## 1. Configuration file
 To start using this engine you need to create _data/config.json_
 
@@ -71,8 +67,6 @@ _mario.png_ and _luigi.png_ are files from _data/img/_ folder
 
 * background-audio - Describes audio tracks which will be played in series. (Menu background music, etc.)
 
-[^ On top ^](https://github.com/pifagorua/Stratwenty/wiki/_new#welcome-to-the-stratwenty-wiki)
-
 ## 2. Scene describing files
 When we have successfully created _config.json_, we can create some scenes for our game!
 
@@ -135,5 +129,3 @@ _objects_ objects parameters:
 * _click_ - only used when _type_:"button", describes action which will be done on mouse click over this object.
 
 Other parameters will be added soon.
-
-[^ On top ^](https://github.com/pifagorua/Stratwenty/wiki/_new#welcome-to-the-stratwenty-wiki)
